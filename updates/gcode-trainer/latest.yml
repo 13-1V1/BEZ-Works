@@ -1,8 +1,8 @@
-version: 1.1.9
+version: 1.1.10
 files:
-  - url: https://github.com/13-1V1/BEZ-Works/releases/download/gcode-trainer-v1.1.9/G-Code-Trainer-Setup-1.1.9.exe
-    sha512: NGEu6bLscKqdBizcRrbNLpySdGcUcPbFVQCK/us9OD3CJTe+IadEmccQeBEzsyjZdQsDkWmy6lR6I2bSxpouYg==
-    size: 105810959
-path: https://github.com/13-1V1/BEZ-Works/releases/download/gcode-trainer-v1.1.9/G-Code-Trainer-Setup-1.1.9.exe
-sha512: NGEu6bLscKqdBizcRrbNLpySdGcUcPbFVQCK/us9OD3CJTe+IadEmccQeBEzsyjZdQsDkWmy6lR6I2bSxpouYg==
-releaseDate: '2026-11-26T04:41:38.291Z'
+  - url: https://github.com/13-1V1/BEZ-Works/releases/download/gcode-trainer-v1.1.10/G-Code-Trainer-Setup-1.1.10.exe
+    sha512: zg311XHJz3z/GTdGy70E+YxTrf9Mi46lNEbg0pctQPEhtgyI+RCs+n1D/yboDpCD4LRD88tewWuWYzA5CRBAkA==
+    size: 105812091
+path: https://github.com/13-1V1/BEZ-Works/releases/download/gcode-trainer-v1.1.10/G-Code-Trainer-Setup-1.1.10.exe
+sha512: zg311XHJz3z/GTdGy70E+YxTrf9Mi46lNEbg0pctQPEhtgyI+RCs+n1D/yboDpCD4LRD88tewWuWYzA5CRBAkA==
+releaseDate: '2026-12-01T02:06:21.123Z'
