@@ -597,7 +597,7 @@
       "name": "Nowhere to Hide",
       "category": "games",
       "status": "ready",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Single-player extraction FPS on a tiny spherical planet, where the curve of the horizon tells you how far away an enemy is. Grab loot and reach the beacon before the hunters close in. Gamepad supported.",
       "details": [
         "You drop onto a planet only about 490 feet in radius. The ground curves away so close that you see less of an enemy the farther off they are: all of them up close, then head and shoulders, then a scalp, then nothing. That is how you judge range.",
@@ -625,14 +625,14 @@
         {
           "label": "Download",
           "platform": "Windows",
-          "url": "https://github.com/13-1V1/BEZ-Works/releases/download/nowhere-to-hide-v1.0.0/NowhereToHide-1.0.0-win64.zip",
-          "sizeBytes": 274437992
+          "url": "https://github.com/13-1V1/BEZ-Works/releases/download/nowhere-to-hide-v1.1.0/NowhereToHide-1.1.0-win64.zip",
+          "sizeBytes": 286056960
         },
         {
           "label": "Download",
           "platform": "macOS",
-          "url": "https://github.com/13-1V1/BEZ-Works/releases/download/nowhere-to-hide-v1.0.0/NowhereToHide-1.0.0-macOS.zip",
-          "sizeBytes": 306150698
+          "url": "https://github.com/13-1V1/BEZ-Works/releases/download/nowhere-to-hide-v1.1.0/NowhereToHide-1.1.0-macOS.zip",
+          "sizeBytes": 317671942
         }
       ],
       "note": "Mac: Intel or Apple Silicon, macOS 11 or newer. The first launch needs Open Anyway (see Install help)."

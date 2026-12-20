@@ -44,13 +44,13 @@
       ], "scrub": { "drop": ["__pycache__"] },
         "add": [["scripts/mac/Start HackPath.command", "HackPath/Start HackPath.command", "755"], ["scripts/mac/How to open on Mac.txt", "HackPath/How to open on Mac.txt"]] }
     ]},
-    { "id": "nowhere-to-hide", "version": "1.0.0", "title": "Nowhere to Hide 1.0.0", "assets": [
-      { "name": "NowhereToHide-1.0.0-win64.zip", "label": "Download", "platform": "Windows", "zip": [
+    { "id": "nowhere-to-hide", "version": "1.1.0", "title": "Nowhere to Hide 1.1.0", "assets": [
+      { "name": "NowhereToHide-1.1.0-win64.zip", "label": "Download", "platform": "Windows", "zip": [
         "C:/Users/brenn/NowhereToHide/dist/windows/NowhereToHide.exe",
         "C:/Users/brenn/NowhereToHide/dist/windows/LICENSE",
         "C:/Users/brenn/NowhereToHide/dist/windows/LICENSES-THIRD-PARTY.txt"
       ]},
-      { "name": "NowhereToHide-1.0.0-macOS.zip", "label": "Download", "platform": "macOS", "file": "C:/Users/brenn/NowhereToHide/dist/macos/Nowhere To Hide (Mac).zip" }
+      { "name": "NowhereToHide-1.1.0-macOS.zip", "label": "Download", "platform": "macOS", "file": "C:/Users/brenn/NowhereToHide/dist/macos/Nowhere To Hide (Mac).zip" }
     ]},
     { "id": "till-the-moon-bleeds", "version": "0.14.0", "title": "Till the Moon Bleeds 0.14.0", "assets": [
       { "name": "TillTheMoonBleeds-0.14.0-win64.7z", "label": "Download", "platform": "Windows", "file": "C:/Users/brenn/OneDrive/Desktop/7DAYS/TillTheMoonBleeds-0.14.0-win64.7z" }
